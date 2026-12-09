@@ -1,0 +1,9 @@
+---
+- name: nginx.installed
+  apt:
+    name:
+      - nginx
+
+- name: Copy nginx.conf
+  template: src={{ nginx_nginx_conf }} dest=/etc/nginx/nginx.conf mode=0644 backup=yes
+  notify: restart nginx

@@ -1,0 +1,3 @@
+---
+nginx_nginx_conf: nginx.conf.j2
+nginx_worker_connections: 768
